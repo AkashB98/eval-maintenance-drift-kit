@@ -1,0 +1,138 @@
+{
+  "flagged_cases": [
+    {
+      "case_id": "case-003",
+      "reason": "retired_alias_in_answer:LumenSearch (source doc-lumen changed)",
+      "source_doc_id": "doc-lumen",
+      "status": "quarantined"
+    },
+    {
+      "case_id": "case-007",
+      "reason": "stale_value_in_answer:Beacon.rate_limit=1000->2000 (source doc-beacon changed)",
+      "source_doc_id": "doc-beacon",
+      "status": "quarantined"
+    },
+    {
+      "case_id": "case-010",
+      "reason": "stale_value_in_answer:Nimbus.timeout_seconds=30->60 (source doc-nimbus changed)",
+      "source_doc_id": "doc-nimbus",
+      "status": "quarantined"
+    },
+    {
+      "case_id": "case-011",
+      "reason": "deprecated_entity_in_answer:Vertex (source doc-vertex changed)",
+      "source_doc_id": "doc-vertex",
+      "status": "quarantined"
+    },
+    {
+      "case_id": "case-014",
+      "reason": "stale_value_in_answer:Beacon.rate_limit=1000->2000 (source doc-beacon changed)",
+      "source_doc_id": "doc-beacon",
+      "status": "quarantined"
+    },
+    {
+      "case_id": "case-020",
+      "reason": "renamed_entity_old_name_in_answer:Aurora->Aurora Prime (source doc-aurora changed)",
+      "source_doc_id": "doc-aurora",
+      "status": "quarantined"
+    },
+    {
+      "case_id": "case-026",
+      "reason": "retired_alias_in_answer:NimbusCloud (source doc-nimbus changed)",
+      "source_doc_id": "doc-nimbus",
+      "status": "quarantined"
+    },
+    {
+      "case_id": "case-032",
+      "reason": "possible_stale_value:Nimbus=30 (field not named; source doc-nimbus changed)",
+      "source_doc_id": "doc-nimbus",
+      "status": "suspect"
+    },
+    {
+      "case_id": "case-034",
+      "reason": "renamed_entity_old_name_in_answer:Aurora->Aurora Prime (source doc-aurora changed)",
+      "source_doc_id": "doc-aurora",
+      "status": "quarantined"
+    },
+    {
+      "case_id": "case-037",
+      "reason": "retired_alias_in_answer:LumenSearch (source doc-lumen changed)",
+      "source_doc_id": "doc-lumen",
+      "status": "quarantined"
+    },
+    {
+      "case_id": "case-040",
+      "reason": "renamed_entity_old_name_in_answer:Quill->Quill Pro (source doc-quill changed)",
+      "source_doc_id": "doc-quill",
+      "status": "quarantined"
+    },
+    {
+      "case_id": "case-041",
+      "reason": "stale_value_in_answer:Nimbus.timeout_seconds=30->60 (source doc-nimbus changed)",
+      "source_doc_id": "doc-nimbus",
+      "status": "quarantined"
+    },
+    {
+      "case_id": "case-044",
+      "reason": "stale_value_in_answer:Beacon.rate_limit=1000->2000 (source doc-beacon changed)",
+      "source_doc_id": "doc-beacon",
+      "status": "quarantined"
+    },
+    {
+      "case_id": "case-046",
+      "reason": "retired_alias_in_answer:NimbusCloud (source doc-nimbus changed)",
+      "source_doc_id": "doc-nimbus",
+      "status": "quarantined"
+    },
+    {
+      "case_id": "case-049",
+      "reason": "stale_value_in_answer:Lumen.result_limit=50->25 (source doc-lumen changed)",
+      "source_doc_id": "doc-lumen",
+      "status": "quarantined"
+    },
+    {
+      "case_id": "case-051",
+      "reason": "renamed_entity_old_name_in_answer:Aurora->Aurora Prime (source doc-aurora changed)",
+      "source_doc_id": "doc-aurora",
+      "status": "quarantined"
+    },
+    {
+      "case_id": "case-062",
+      "reason": "deprecated_entity_in_answer:Vertex (source doc-vertex changed)",
+      "source_doc_id": "doc-vertex",
+      "status": "quarantined"
+    },
+    {
+      "case_id": "case-070",
+      "reason": "renamed_entity_old_name_in_answer:Quill->Quill Pro (source doc-quill changed)",
+      "source_doc_id": "doc-quill",
+      "status": "quarantined"
+    },
+    {
+      "case_id": "case-072",
+      "reason": "stale_value_in_answer:Lumen.result_limit=50->25 (source doc-lumen changed)",
+      "source_doc_id": "doc-lumen",
+      "status": "quarantined"
+    },
+    {
+      "case_id": "case-074",
+      "reason": "deprecated_entity_in_answer:Vertex (source doc-vertex changed)",
+      "source_doc_id": "doc-vertex",
+      "status": "quarantined"
+    },
+    {
+      "case_id": "case-079",
+      "reason": "renamed_entity_old_name_in_answer:Quill->Quill Pro (source doc-quill changed)",
+      "source_doc_id": "doc-quill",
+      "status": "quarantined"
+    },
+    {
+      "case_id": "case-080",
+      "reason": "deprecated_entity_in_answer:Vertex (source doc-vertex changed)",
+      "source_doc_id": "doc-vertex",
+      "status": "quarantined"
+    }
+  ],
+  "note": "Flagged = status suspect or quarantined. Listing a case here is the detector's whole output for it \u2014 there is no approval workflow.",
+  "num_flagged": 22
+}
