@@ -1,0 +1,43 @@
+"""Eval maintenance drift kit: flag eval cases whose ground truth went stale after a source-doc change."""
+from .core import (
+    STATUSES,
+    CHANGE_TYPES,
+    CHANGELOG,
+    DOCS,
+    Change,
+    SourceDoc,
+    EvalCase,
+    Verdict,
+    evaluate_case,
+    evaluate_cases,
+    flagged_case_ids,
+    quarantine_payload,
+    generate_cases,
+    respondent_passes,
+    suite_pass_rates,
+    detection_summary,
+    run_all,
+    check_report,
+)
+
+__all__ = [
+    "STATUSES",
+    "CHANGE_TYPES",
+    "CHANGELOG",
+    "DOCS",
+    "Change",
+    "SourceDoc",
+    "EvalCase",
+    "Verdict",
+    "evaluate_case",
+    "evaluate_cases",
+    "flagged_case_ids",
+    "quarantine_payload",
+    "generate_cases",
+    "respondent_passes",
+    "suite_pass_rates",
+    "detection_summary",
+    "run_all",
+    "check_report",
+]
+__version__ = "0.1.0"
