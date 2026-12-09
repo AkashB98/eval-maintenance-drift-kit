@@ -1,0 +1,655 @@
+{
+  "change_types": [
+    "rename",
+    "alias_retire",
+    "value_change",
+    "deprecation"
+  ],
+  "changelog": [
+    {
+      "change_id": "chg-01",
+      "change_type": "rename",
+      "doc_id": "doc-aurora",
+      "entity": "Aurora",
+      "field": null,
+      "from_hash": "abae2d864a33c12c",
+      "new_value": "Aurora Prime",
+      "old_value": "Aurora",
+      "to_hash": "3c528e740988ac69"
+    },
+    {
+      "change_id": "chg-02",
+      "change_type": "rename",
+      "doc_id": "doc-quill",
+      "entity": "Quill",
+      "field": null,
+      "from_hash": "2d7f594b3d96e4cf",
+      "new_value": "Quill Pro",
+      "old_value": "Quill",
+      "to_hash": "122cc9cf77cea3be"
+    },
+    {
+      "change_id": "chg-03",
+      "change_type": "value_change",
+      "doc_id": "doc-nimbus",
+      "entity": "Nimbus",
+      "field": "timeout_seconds",
+      "from_hash": "e7590b8ac7e44050",
+      "new_value": "60",
+      "old_value": "30",
+      "to_hash": "b09154fd60cceeea"
+    },
+    {
+      "change_id": "chg-04",
+      "change_type": "value_change",
+      "doc_id": "doc-beacon",
+      "entity": "Beacon",
+      "field": "rate_limit",
+      "from_hash": "42ee2ad382e0602c",
+      "new_value": "2000",
+      "old_value": "1000",
+      "to_hash": "3a361a6552ce4216"
+    },
+    {
+      "change_id": "chg-05",
+      "change_type": "value_change",
+      "doc_id": "doc-lumen",
+      "entity": "Lumen",
+      "field": "result_limit",
+      "from_hash": "809316acb986268e",
+      "new_value": "25",
+      "old_value": "50",
+      "to_hash": "c4b1d69f92c744e4"
+    },
+    {
+      "change_id": "chg-06",
+      "change_type": "deprecation",
+      "doc_id": "doc-vertex",
+      "entity": "Vertex",
+      "field": null,
+      "from_hash": "c4ae8a8e513c6c9e",
+      "new_value": null,
+      "old_value": "Vertex",
+      "to_hash": "306978de2d96027f"
+    },
+    {
+      "change_id": "chg-07",
+      "change_type": "alias_retire",
+      "doc_id": "doc-nimbus",
+      "entity": "Nimbus",
+      "field": null,
+      "from_hash": "e7590b8ac7e44050",
+      "new_value": null,
+      "old_value": "NimbusCloud",
+      "to_hash": "b09154fd60cceeea"
+    },
+    {
+      "change_id": "chg-08",
+      "change_type": "alias_retire",
+      "doc_id": "doc-lumen",
+      "entity": "Lumen",
+      "field": null,
+      "from_hash": "809316acb986268e",
+      "new_value": null,
+      "old_value": "LumenSearch",
+      "to_hash": "c4b1d69f92c744e4"
+    }
+  ],
+  "detection": {
+    "accuracy": 0.925,
+    "false_negatives": 4,
+    "false_positives": 2,
+    "hard_negatives_correctly_active": 14,
+    "hard_negatives_total": 16,
+    "per_category": {
+      "clean": {
+        "cases": 40,
+        "flagged": 0,
+        "flagged_stale": 0,
+        "planted_stale": 0
+      },
+      "hard_negative": {
+        "cases": 16,
+        "flagged": 2,
+        "flagged_stale": 0,
+        "planted_stale": 0
+      },
+      "stale_alias": {
+        "cases": 4,
+        "flagged": 4,
+        "flagged_stale": 4,
+        "planted_stale": 4
+      },
+      "stale_alias_missed": {
+        "cases": 2,
+        "flagged": 0,
+        "flagged_stale": 0,
+        "planted_stale": 2
+      },
+      "stale_deprecation": {
+        "cases": 4,
+        "flagged": 4,
+        "flagged_stale": 4,
+        "planted_stale": 4
+      },
+      "stale_deprecation_missed": {
+        "cases": 2,
+        "flagged": 0,
+        "flagged_stale": 0,
+        "planted_stale": 2
+      },
+      "stale_rename": {
+        "cases": 6,
+        "flagged": 6,
+        "flagged_stale": 6,
+        "planted_stale": 6
+      },
+      "stale_value": {
+        "cases": 6,
+        "flagged": 6,
+        "flagged_stale": 6,
+        "planted_stale": 6
+      }
+    },
+    "planted_stale_cases": 24,
+    "planted_valid_cases": 56,
+    "precision": 0.909091,
+    "recall": 0.833333,
+    "status_counts": {
+      "active": 58,
+      "quarantined": 21,
+      "suspect": 1
+    },
+    "total_cases": 80,
+    "true_negatives": 54,
+    "true_positives": 20
+  },
+  "note": "Synthetic cases with planted staleness, each linked to a source doc (ID + authored version + content hash). Detection is scored against the planted truth, which the detector never reads. Predicted stale = status is suspect or quarantined. Flagged case IDs are also written to quarantine.json by run_evals.py.",
+  "num_cases": 80,
+  "num_changes": 8,
+  "num_flagged": 22,
+  "seed": 42,
+  "source_docs": {
+    "doc-aurora": {
+      "current_hash": "3c528e740988ac69",
+      "current_version": 2,
+      "entity": "Aurora",
+      "previous_hash": "abae2d864a33c12c"
+    },
+    "doc-beacon": {
+      "current_hash": "3a361a6552ce4216",
+      "current_version": 2,
+      "entity": "Beacon",
+      "previous_hash": "42ee2ad382e0602c"
+    },
+    "doc-harbor": {
+      "current_hash": "970d8dbbf288aade",
+      "current_version": 1,
+      "entity": "Harbor",
+      "previous_hash": null
+    },
+    "doc-lumen": {
+      "current_hash": "c4b1d69f92c744e4",
+      "current_version": 2,
+      "entity": "Lumen",
+      "previous_hash": "809316acb986268e"
+    },
+    "doc-nimbus": {
+      "current_hash": "b09154fd60cceeea",
+      "current_version": 2,
+      "entity": "Nimbus",
+      "previous_hash": "e7590b8ac7e44050"
+    },
+    "doc-orbit": {
+      "current_hash": "035b356b2b485e88",
+      "current_version": 1,
+      "entity": "Orbit",
+      "previous_hash": null
+    },
+    "doc-pulse": {
+      "current_hash": "6c664d5f5c28b665",
+      "current_version": 1,
+      "entity": "Pulse",
+      "previous_hash": null
+    },
+    "doc-quill": {
+      "current_hash": "122cc9cf77cea3be",
+      "current_version": 2,
+      "entity": "Quill",
+      "previous_hash": "2d7f594b3d96e4cf"
+    },
+    "doc-summit": {
+      "current_hash": "d6780836140494cc",
+      "current_version": 1,
+      "entity": "Summit",
+      "previous_hash": null
+    },
+    "doc-vertex": {
+      "current_hash": "306978de2d96027f",
+      "current_version": 2,
+      "entity": "Vertex",
+      "previous_hash": "c4ae8a8e513c6c9e"
+    }
+  },
+  "statuses": [
+    "active",
+    "suspect",
+    "quarantined"
+  ],
+  "suite_scores": {
+    "inflation_vs_oracle_removal": 0.053571,
+    "pass_rate_after_removing_flagged": 0.862069,
+    "pass_rate_after_removing_planted_stale": 0.821429,
+    "pass_rate_before": 0.875,
+    "passed_after_removing_flagged": 50,
+    "passed_after_removing_planted_stale": 46,
+    "passed_before": 70,
+    "planted_stale_cases_passing_spuriously": 24,
+    "respondent": "frozen_pre_change_snapshot",
+    "total_after_removing_flagged": 58,
+    "total_after_removing_planted_stale": 56,
+    "total_before": 80
+  },
+  "verdicts": [
+    {
+      "case_id": "case-001",
+      "reason": null,
+      "status": "active"
+    },
+    {
+      "case_id": "case-002",
+      "reason": null,
+      "status": "active"
+    },
+    {
+      "case_id": "case-003",
+      "reason": "retired_alias_in_answer:LumenSearch (source doc-lumen changed)",
+      "status": "quarantined"
+    },
+    {
+      "case_id": "case-004",
+      "reason": null,
+      "status": "active"
+    },
+    {
+      "case_id": "case-005",
+      "reason": null,
+      "status": "active"
+    },
+    {
+      "case_id": "case-006",
+      "reason": null,
+      "status": "active"
+    },
+    {
+      "case_id": "case-007",
+      "reason": "stale_value_in_answer:Beacon.rate_limit=1000->2000 (source doc-beacon changed)",
+      "status": "quarantined"
+    },
+    {
+      "case_id": "case-008",
+      "reason": null,
+      "status": "active"
+    },
+    {
+      "case_id": "case-009",
+      "reason": null,
+      "status": "active"
+    },
+    {
+      "case_id": "case-010",
+      "reason": "stale_value_in_answer:Nimbus.timeout_seconds=30->60 (source doc-nimbus changed)",
+      "status": "quarantined"
+    },
+    {
+      "case_id": "case-011",
+      "reason": "deprecated_entity_in_answer:Vertex (source doc-vertex changed)",
+      "status": "quarantined"
+    },
+    {
+      "case_id": "case-012",
+      "reason": null,
+      "status": "active"
+    },
+    {
+      "case_id": "case-013",
+      "reason": null,
+      "status": "active"
+    },
+    {
+      "case_id": "case-014",
+      "reason": "stale_value_in_answer:Beacon.rate_limit=1000->2000 (source doc-beacon changed)",
+      "status": "quarantined"
+    },
+    {
+      "case_id": "case-015",
+      "reason": null,
+      "status": "active"
+    },
+    {
+      "case_id": "case-016",
+      "reason": null,
+      "status": "active"
+    },
+    {
+      "case_id": "case-017",
+      "reason": null,
+      "status": "active"
+    },
+    {
+      "case_id": "case-018",
+      "reason": null,
+      "status": "active"
+    },
+    {
+      "case_id": "case-019",
+      "reason": null,
+      "status": "active"
+    },
+    {
+      "case_id": "case-020",
+      "reason": "renamed_entity_old_name_in_answer:Aurora->Aurora Prime (source doc-aurora changed)",
+      "status": "quarantined"
+    },
+    {
+      "case_id": "case-021",
+      "reason": null,
+      "status": "active"
+    },
+    {
+      "case_id": "case-022",
+      "reason": null,
+      "status": "active"
+    },
+    {
+      "case_id": "case-023",
+      "reason": null,
+      "status": "active"
+    },
+    {
+      "case_id": "case-024",
+      "reason": null,
+      "status": "active"
+    },
+    {
+      "case_id": "case-025",
+      "reason": null,
+      "status": "active"
+    },
+    {
+      "case_id": "case-026",
+      "reason": "retired_alias_in_answer:NimbusCloud (source doc-nimbus changed)",
+      "status": "quarantined"
+    },
+    {
+      "case_id": "case-027",
+      "reason": null,
+      "status": "active"
+    },
+    {
+      "case_id": "case-028",
+      "reason": null,
+      "status": "active"
+    },
+    {
+      "case_id": "case-029",
+      "reason": null,
+      "status": "active"
+    },
+    {
+      "case_id": "case-030",
+      "reason": null,
+      "status": "active"
+    },
+    {
+      "case_id": "case-031",
+      "reason": null,
+      "status": "active"
+    },
+    {
+      "case_id": "case-032",
+      "reason": "possible_stale_value:Nimbus=30 (field not named; source doc-nimbus changed)",
+      "status": "suspect"
+    },
+    {
+      "case_id": "case-033",
+      "reason": null,
+      "status": "active"
+    },
+    {
+      "case_id": "case-034",
+      "reason": "renamed_entity_old_name_in_answer:Aurora->Aurora Prime (source doc-aurora changed)",
+      "status": "quarantined"
+    },
+    {
+      "case_id": "case-035",
+      "reason": null,
+      "status": "active"
+    },
+    {
+      "case_id": "case-036",
+      "reason": null,
+      "status": "active"
+    },
+    {
+      "case_id": "case-037",
+      "reason": "retired_alias_in_answer:LumenSearch (source doc-lumen changed)",
+      "status": "quarantined"
+    },
+    {
+      "case_id": "case-038",
+      "reason": null,
+      "status": "active"
+    },
+    {
+      "case_id": "case-039",
+      "reason": null,
+      "status": "active"
+    },
+    {
+      "case_id": "case-040",
+      "reason": "renamed_entity_old_name_in_answer:Quill->Quill Pro (source doc-quill changed)",
+      "status": "quarantined"
+    },
+    {
+      "case_id": "case-041",
+      "reason": "stale_value_in_answer:Nimbus.timeout_seconds=30->60 (source doc-nimbus changed)",
+      "status": "quarantined"
+    },
+    {
+      "case_id": "case-042",
+      "reason": null,
+      "status": "active"
+    },
+    {
+      "case_id": "case-043",
+      "reason": null,
+      "status": "active"
+    },
+    {
+      "case_id": "case-044",
+      "reason": "stale_value_in_answer:Beacon.rate_limit=1000->2000 (source doc-beacon changed)",
+      "status": "quarantined"
+    },
+    {
+      "case_id": "case-045",
+      "reason": null,
+      "status": "active"
+    },
+    {
+      "case_id": "case-046",
+      "reason": "retired_alias_in_answer:NimbusCloud (source doc-nimbus changed)",
+      "status": "quarantined"
+    },
+    {
+      "case_id": "case-047",
+      "reason": null,
+      "status": "active"
+    },
+    {
+      "case_id": "case-048",
+      "reason": null,
+      "status": "active"
+    },
+    {
+      "case_id": "case-049",
+      "reason": "stale_value_in_answer:Lumen.result_limit=50->25 (source doc-lumen changed)",
+      "status": "quarantined"
+    },
+    {
+      "case_id": "case-050",
+      "reason": null,
+      "status": "active"
+    },
+    {
+      "case_id": "case-051",
+      "reason": "renamed_entity_old_name_in_answer:Aurora->Aurora Prime (source doc-aurora changed)",
+      "status": "quarantined"
+    },
+    {
+      "case_id": "case-052",
+      "reason": null,
+      "status": "active"
+    },
+    {
+      "case_id": "case-053",
+      "reason": null,
+      "status": "active"
+    },
+    {
+      "case_id": "case-054",
+      "reason": null,
+      "status": "active"
+    },
+    {
+      "case_id": "case-055",
+      "reason": null,
+      "status": "active"
+    },
+    {
+      "case_id": "case-056",
+      "reason": null,
+      "status": "active"
+    },
+    {
+      "case_id": "case-057",
+      "reason": null,
+      "status": "active"
+    },
+    {
+      "case_id": "case-058",
+      "reason": null,
+      "status": "active"
+    },
+    {
+      "case_id": "case-059",
+      "reason": null,
+      "status": "active"
+    },
+    {
+      "case_id": "case-060",
+      "reason": null,
+      "status": "active"
+    },
+    {
+      "case_id": "case-061",
+      "reason": null,
+      "status": "active"
+    },
+    {
+      "case_id": "case-062",
+      "reason": "deprecated_entity_in_answer:Vertex (source doc-vertex changed)",
+      "status": "quarantined"
+    },
+    {
+      "case_id": "case-063",
+      "reason": null,
+      "status": "active"
+    },
+    {
+      "case_id": "case-064",
+      "reason": null,
+      "status": "active"
+    },
+    {
+      "case_id": "case-065",
+      "reason": null,
+      "status": "active"
+    },
+    {
+      "case_id": "case-066",
+      "reason": null,
+      "status": "active"
+    },
+    {
+      "case_id": "case-067",
+      "reason": null,
+      "status": "active"
+    },
+    {
+      "case_id": "case-068",
+      "reason": null,
+      "status": "active"
+    },
+    {
+      "case_id": "case-069",
+      "reason": null,
+      "status": "active"
+    },
+    {
+      "case_id": "case-070",
+      "reason": "renamed_entity_old_name_in_answer:Quill->Quill Pro (source doc-quill changed)",
+      "status": "quarantined"
+    },
+    {
+      "case_id": "case-071",
+      "reason": null,
+      "status": "active"
+    },
+    {
+      "case_id": "case-072",
+      "reason": "stale_value_in_answer:Lumen.result_limit=50->25 (source doc-lumen changed)",
+      "status": "quarantined"
+    },
+    {
+      "case_id": "case-073",
+      "reason": null,
+      "status": "active"
+    },
+    {
+      "case_id": "case-074",
+      "reason": "deprecated_entity_in_answer:Vertex (source doc-vertex changed)",
+      "status": "quarantined"
+    },
+    {
+      "case_id": "case-075",
+      "reason": null,
+      "status": "active"
+    },
+    {
+      "case_id": "case-076",
+      "reason": null,
+      "status": "active"
+    },
+    {
+      "case_id": "case-077",
+      "reason": null,
+      "status": "active"
+    },
+    {
+      "case_id": "case-078",
+      "reason": null,
+      "status": "active"
+    },
+    {
+      "case_id": "case-079",
+      "reason": "renamed_entity_old_name_in_answer:Quill->Quill Pro (source doc-quill changed)",
+      "status": "quarantined"
+    },
+    {
+      "case_id": "case-080",
+      "reason": "deprecated_entity_in_answer:Vertex (source doc-vertex changed)",
+      "status": "quarantined"
+    }
+  ]
+}
